@@ -1,0 +1,1 @@
+print("SK" if int(input()) % 7 not in [0, 2] else "CY")
